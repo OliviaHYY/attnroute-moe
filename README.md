@@ -3,7 +3,7 @@
 **Attention-Prior Routing for Mixture-of-Experts Vision Transformers**  
 Hanyu (Olivia) Yu
 
-[![Zenodo](https://shields.io)](https://doi.org/10.5281/zenodo.24269530)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24269530.svg)](https://doi.org/10.5281/zenodo.24269530)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Code, experiment logs, and figures for the AttnRoute-MoE paper.
