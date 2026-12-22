@@ -3,7 +3,7 @@
 **Attention-Prior Routing for Mixture-of-Experts Vision Transformers**  
 Hanyu (Olivia) Yu
 
-[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24269530)
+[![Zenodo](https://shields.io)](https://doi.org/10.5281/zenodo.24269530)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Code, experiment logs, and figures for the AttnRoute-MoE paper.
@@ -45,6 +45,7 @@ pip install torch torchvision transformers numpy matplotlib
 | E4 Version B | AttnRoute-MoE T50% (3 seeds) |
 | E4b Version B | AttnRoute-MoE T25% |
 | E7 Entropy only | Signal dropout ablation | 
+| E8 E = 8 | E=8, k=2 (single seed, preliminary) |
 | E10 Version A | AttnRoute-MoE, W_r removed |
 | E10b Random Prior | Random prior ablation |
 | E17 Specialization | Expert routing analysis |
