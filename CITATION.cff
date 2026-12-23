@@ -1,10 +1,10 @@
-cff-version: 1.2.0
+cff-version: 1.2.1
 message: "If you use this software, please cite both the software and the accompanying preprint."
 type: software
 title: "AttnRoute-MoE: Attention-Prior Routing for Mixture-of-Experts Vision Transformers"
-version: 1.2.0
-date-released: 2026-11-16
-url: "https://doi.org/10.5281/zenodo.24269530"
+version: 1.2.1
+date-released: 2026-12-22
+url: "https://doi.org/10.5281/zenodo.21635491"
 repository-code: "https://github.com/OliviaHYY/attnroute-moe"
 license: MIT
 authors:
@@ -25,5 +25,5 @@ preferred-citation:
     - family-names: "Yu"
       given-names: "Hanyu"
       orcid: "https://orcid.org" # Replace with your 16-digit ORCID iD
-  doi: "10.5281/zenodo.24269530"
+  doi: "10.5281/zenodo.21635491"
   year: 2026
